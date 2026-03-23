@@ -49,5 +49,29 @@ class Tree():
         else:
             return self._search(value, currentNode.getLeft())
 
+    def minimum(self, currentNode=None):
+        if self.tree == None:
+            return None
+
+        if currentNode is None:
+            currentNode = self.tree
+
+        if currentNode.getLeft() is None:
+            return currentNode.value
+
+        return self.minimum(currentNode.getLeft())
+
+    def maximum(self, currentNode=None):
+        if self.tree == None:
+            return None
+
+        if currentNode is None:
+            currentNode = self.tree
+        
+        if currentNode.getRight() is None:
+            return currentNode.value
+        
+        return self.maximum(currentNode.getRight())
+
     def remove(self, value):
         pass
