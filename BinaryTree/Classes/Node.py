@@ -6,6 +6,9 @@ class Node():
         self.father = None
         self.count = 1
 
+    def isRoot(self):
+        return self.getFather() is None
+
     def isRight(self):
         father = self.getFather()
         if father == None:
