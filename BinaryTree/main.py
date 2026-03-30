@@ -4,13 +4,16 @@ from Classes.Node import Node
 
 def test():
     arvore = Tree()
-    lista = [999, 7, 4, 6, 3, 11, 9, 18, 14, 19, 12, 17, 22, 20, 21, 10, 13, 15, 16, 8, 5, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+    lista = [7, 4, 6, 3, 11, 9, 2, 18, 14, 19, 12, 17, 22, 20, 21, 10, 13, 15, 16, 8, 5]
     for e in lista:
         arvore.insert(e)
 
     # Node.printNode(arvore.search(2))
     # print(arvore.minimum())
-    print(arvore.maximum())
+    # print(arvore.maximum())
+    # print(arvore.search(2))
+    # Node.printNode(arvore.sucessor(13))
+    Node.printNode(arvore.predecessor(12))
 
 
 def main():

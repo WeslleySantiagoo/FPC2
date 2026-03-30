@@ -9,6 +9,9 @@ class Node():
     def isRoot(self):
         return self.getFather() is None
 
+    def isLeaf(self):
+        return self.getLeft() is None and self.getRight() is None
+
     def isRight(self):
         father = self.getFather()
         if father == None:
@@ -64,6 +67,10 @@ class Node():
             return father.getLeft()
 
     def printNode(self):
+        if self is None:
+            print("Node is None")
+            return
+        
         print(f"ValueFather: {self.getValueFather()}")
         print(f"Value: {self.value}")
         print(f"ValueLeft: {self.getValueLeft()}")
